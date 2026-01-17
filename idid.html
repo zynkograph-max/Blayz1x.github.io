@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blayz1x AE Resources</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #1b1530, #050507 70%);
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 60px;
+    }
+
+    nav a {
+      color: #bbb;
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #8b5cf6;
+    }
+
+    .Discord {
+      background: linear-gradient(135deg, #8b5cf6, #6366f1);
+      padding: 10px 20px;
+      border-radius: 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 120px 20px 80px;
+    }
+
+    .hero h1 {
+      font-size: 64px;
+      font-weight: 800;
+    }
+
+    .gradient {
+      background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 640px;
+      margin: 20px auto 0;
+      color: #aaa;
+      font-size: 18px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 30px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+
+    .card h2 {
+      font-size: 36px;
+      color: #8b5cf6;
+    }
+
+    .card span {
+      color: #aaa;
+    }
+
+    .btn {
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      border: 1px solid transparent;
+    }
+
+    .btn.secondary {
+      border-color: #8b5cf6;
+      color: #8b5cf6;
+    }
+
+    /* ==== CATEGORIES ==== */
+
+    .categories {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .cat {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #bbb;
+      padding: 10px 22px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .cat:hover {
+      color: white;
+      border-color: #8b5cf6;
+    }
+
+    .cat.active {
+      background: linear-gradient(135deg, #8b5cf6, #6366f1);
+      color: white;
+      border-color: transparent;
+    }
+
+    /* ==== RESSOURCES ==== */
+
+    .resources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .resource-card {
+      max-width: 420px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .resource-card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .resource-card h3 {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .resource-card p {
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <strong>Blayz1x</strong>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Resources</a>
+    <a href="#">Requests</a>
+    <a href="#">Wiki</a>
+    <a href="#">Premium</a>
+  </nav>
+
+  <a class="Discord" href="https://discord.gg/hcZwTvac" target="_blank">
+    Discord
+  </a>
+</header>
+
+<section style="max-width:1200px;margin:80px auto;padding:0 20px;">
+  <h2 style="font-size:36px;margin-bottom:30px;">Ressources</h2>
+
+  <!-- CATEGORIES -->
+  <div class="categories">
+    <button class="cat active" data-filter="all">All</button>
+    <button class="cat" data-filter="clips">Clips</button>
+    <button class="cat" data-filter="scenepacks">Scenepacks</button>
+    <button class="cat" data-filter="plugins">Plugins</button>
+    <button class="cat" data-filter="pack">Pack</button>
+    <button class="cat" data-filter="effect">Effect</button>
+  </div>
+
+  <div class="resources-grid">
+
+    <div class="card resource-card" data-category="pack">
+      <img src="preview1.png" alt="">
+      <h3>New Brian.aep EDITING PACK V1</h3>
+      <p>Presets & Effects</p>
+      <a href="resource.html" class="btn secondary">Voir la ressource</a>
+    </div>
+
+    <div class="card resource-card" data-category="pack">
+      <img src="preview2.png" alt="">
+      <h3>Seb_ae's 20 k editing Pack</h3>
+      <p>Presets & Effects</p>
+      <a href="resource - Copie.html" class="btn secondary">Voir la ressource</a>
+    </div>
+	
+	<div class="card resource-card" data-category="pack">
+      <img src="preview3.png" alt="">
+      <h3>FOLES V10 PACK</h3>
+      <p>Presets & Effects</p>
+      <a href="resource (2).html" class="btn secondary">Voir la ressource</a>
+    </div>
+	
+	<div class="card resource-card" data-category="clips">
+      <img src="preview4.png" alt="">
+      <h3>Joe Goldberg Clips</h3>
+      <p>Clips</p>
+      <a href="resource (3).html" class="btn secondary">Voir la ressource</a>
+    </div>
+	
+	<div class="card resource-card" data-category="scenepacks">
+      <img src="preview5.png" alt="">
+      <h3>Day 2 Ellie Williams</h3>
+      <p>ScenePacks</p>
+      <a href="resource (4).html" class="btn secondary">Voir la ressource</a>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  const buttons = document.querySelectorAll('.cat');
+  const cards = document.querySelectorAll('.resource-card');
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filter = btn.dataset.filter;
+
+      cards.forEach(card => {
+        card.style.display =
+          filter === 'all' || card.dataset.category === filter
+            ? 'block'
+            : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
